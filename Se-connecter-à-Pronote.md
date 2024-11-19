@@ -17,7 +17,7 @@
 
    ![image windows](./TP1-Creer-des-guide-dutilisation-etudiant/assets/Screenshot_4.png)
    
-2. Taper au clavier ""
+2. Taper au clavier "Google Chrome"
 
    ![image Google Chrome](./TP1-Creer-des-guide-dutilisation-etudiant/assets/Screenshot_1.png)
 3. Appuyer sur la touche "Entrée"
@@ -42,5 +42,6 @@
 
 4. Cliquer sur la fleche 
 
-   ![image fleche](./TP1-Creer-des-guide-dutilisation-etudiant/assets/Screenshot_6.png)
+  
+![Screenshot_6](https://github.com/user-attachments/assets/522d6b9c-fb57-4318-91b8-9bfe5313c97e)
 
