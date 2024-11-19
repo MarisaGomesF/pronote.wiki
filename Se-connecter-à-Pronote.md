@@ -17,15 +17,20 @@
 
    ![image windows](./TP1-Creer-des-guide-dutilisation-etudiant/assets/Screenshot_4.png)
    
+![Screenshot_4](https://github.com/user-attachments/assets/83f773a3-bc86-4938-9c1b-3b98e4ba2f44)
+
 2. Taper au clavier "Google Chrome"
 
    ![image Google Chrome](./TP1-Creer-des-guide-dutilisation-etudiant/assets/Screenshot_1.png)
+![Screenshot_1](https://github.com/user-attachments/assets/709ba828-8d56-42a6-835a-a2448c047937)
+
 3. Appuyer sur la touche "Entrée"
    
 ## Etape 4: Aller sur la Plateforme Atrium
 1. Dans la barre de recherche taper "https://www.atrium-sud.fr/"
 
    ![image url atrium](./TP1-Creer-des-guide-dutilisation-etudiant/assets/Screenshot_2.png)
+![Screenshot_2](https://github.com/user-attachments/assets/790afe64-7f31-41ce-a900-20de60331ee1)
 
 2. Appuyer sur la touche "Entrée"
 
@@ -35,10 +40,11 @@
 2. Renseigner vos identifiants et appuyer sur "se connecter"
 
    ![image session](./TP1-Creer-des-guide-dutilisation-etudiant/assets/Screenshot_3.png)
+![Screenshot_3](https://github.com/user-attachments/assets/9a6eed2e-80b0-4496-aa31-100efb741013)
 
 3. Cliquer sur l'onglet Pronote
 
-   ![image onglet pronote](./TP1-Creer-des-guide-dutilisation-etudiant/assets/Screenshot_5.png)
+![Screenshot_5](https://github.com/user-attachments/assets/0c00706a-bb5b-4da9-a878-5450b8be2ce5)
 
 4. Cliquer sur la fleche 
 
